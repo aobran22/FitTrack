@@ -11,3 +11,4 @@ export 'src/models/exercise_set.dart';
 export 'src/repositories/activity_repository.dart';
 export 'src/repositories/exercise_repository.dart';
 export 'src/utils/formatters.dart';
+export 'src/utils/input_parsing.dart';
