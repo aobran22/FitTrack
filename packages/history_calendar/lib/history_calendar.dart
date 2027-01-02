@@ -1,5 +1,5 @@
-/// A Calculator.
-class Calculator {
-  /// Returns [value] plus 1.
-  int addOne(int value) => value + 1;
-}
+/// Modul prikaza povijesti treninga u obliku mjesečnog kalendara.
+library;
+
+export 'src/calendar_history_module.dart';
+export 'src/calendar_utils.dart';

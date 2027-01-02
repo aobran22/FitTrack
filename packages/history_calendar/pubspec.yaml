@@ -1,3 +1,4 @@
+publish_to: none
 name: history_calendar
 description: "A new Flutter package project."
 version: 0.0.1
@@ -10,6 +11,8 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
+  core:
+    path: ../core
 
 dev_dependencies:
   flutter_test:

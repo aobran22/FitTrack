@@ -1,5 +1,6 @@
 import 'package:core/core.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:history_calendar/history_calendar.dart';
 import 'package:history_list/history_list.dart';
 
 /// JEDINO mjesto u aplikaciji gdje se navode moduli prikaza povijesti (composition root).
@@ -12,7 +13,7 @@ import 'package:history_list/history_list.dart';
 final historyModulesProvider = Provider<List<HistoryViewModule>>(
   (ref) => const [
     ListHistoryModule(),
-    // CalendarHistoryModule(),  // packages/history_calendar
+    CalendarHistoryModule(),
     // TimelineHistoryModule(),  // ideja za treći modul: vremenska crta
   ],
 );
