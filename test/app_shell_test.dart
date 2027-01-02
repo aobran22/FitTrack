@@ -27,6 +27,19 @@ void main() {
     expect(find.text('Još nema evidentiranih aktivnosti.'), findsOneWidget);
   });
 
+  testWidgets('povijest nudi prikaz kao listu i kao kalendar', (tester) async {
+    await pumpApp(tester);
+
+    await tester.tap(find.byTooltip('Način prikaza'));
+    await tester.pumpAndSettle();
+    expect(find.text('Lista'), findsOneWidget);
+    expect(find.text('Kalendar'), findsOneWidget);
+
+    await tester.tap(find.text('Kalendar'));
+    await tester.pumpAndSettle();
+    expect(find.byTooltip('Sljedeći mjesec'), findsOneWidget);
+  });
+
   testWidgets('navigacijska traka otvara sve ekrane', (tester) async {
     await pumpApp(tester);
 
